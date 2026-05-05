@@ -62,14 +62,15 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Assets\Scripts\GameController.cs" />
-    <Compile Include="Assets\Scripts\SceneManager.cs" />
-    <Compile Include="Assets\Scripts\CharacterInfo.cs" />
-    <Compile Include="Assets\Scripts\ClothingCategory.cs" />
-    <Compile Include="Assets\Scripts\DropZone.cs" />
-    <Compile Include="Assets\Scripts\CharacterSizer.cs" />
-    <Compile Include="Assets\Scripts\CharacterSelector.cs" />
-    <Compile Include="Assets\Scripts\SoundManager.cs" />
-    <Compile Include="Assets\Scripts\DragAndDrop.cs" />
+    <Compile Include="Assets\Scripts\OldScripts\CharacterSizer.cs" />
+    <Compile Include="Assets\Scripts\OldScripts\DragAndDrop.cs" />
+    <Compile Include="Assets\Scripts\OldScripts\SoundManager.cs" />
+    <Compile Include="Assets\Scripts\OldScripts\DropZone.cs" />
+    <Compile Include="Assets\Scripts\OldScripts\CharacterInfo.cs" />
+    <Compile Include="Assets\Scripts\OldScripts\SceneManager.cs" />
+    <Compile Include="Assets\Scripts\OldScripts\ClothingCategory.cs" />
+    <Compile Include="Assets\Scripts\Class2.cs" />
+    <Compile Include="Assets\Scripts\SceneController.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Assets\TextMesh Pro\Shaders\TMPro.cginc" />
